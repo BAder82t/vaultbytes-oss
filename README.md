@@ -9,12 +9,13 @@ This repository is the index. Each tool lives in its own repository with its own
 | If you want to... | Use | Licence |
 |---|---|---|
 | find inputs where an encrypted program gives a different answer from its plaintext reference | [FHE Oracle](https://github.com/BAder82t/fhe-oracle-oss) | AGPL-3.0 |
-| check that an FHE library returns correct results on every push, from CI | [VaultBytes Verify Action](https://github.com/BAder82t/verify-action) (private pilot, a token is needed) | no licence file yet, see its README |
+| check that an FHE library returns correct results on every push, from CI | [VaultBytes Verify Action](https://github.com/BAder82t/verify-action) (private pilot, a token is needed) | proprietary: the source is visible, no licence is granted, see its `LICENSE` |
 | replay known attacks against your FHE configuration as a regression gate | [FHE Attack Replay](https://github.com/BAder82t/fhe-attack-replay) (also a [GitHub Action](https://github.com/marketplace/actions/fhe-attack-replay)) | Apache-2.0 |
 | compute fairness metrics on encrypted predictions | [Fairlearn-FHE](https://github.com/BAder82t/fairlearn-fhe) ([docs](https://bader82t.github.io/fairlearn-fhe/)) | Apache-2.0 |
 | produce signed, depth-tracked audit evidence for regulated AI | [RegAudit-FHE](https://github.com/BAder82t/regaudit-fhe) | AGPL-3.0, with a commercial licence |
 | explain encrypted models (Kernel SHAP under CKKS) | [CipherExplain](https://vaultbytes.com/cipherexplain.html), whose BHDR regression kernel is open in [bhdr-encrypted-shap](https://github.com/BAder82t/bhdr-encrypted-shap) | AGPL-3.0, with a commercial licence |
 | keep data and models private across organisations, with purpose-bound release and auditable evidence | [Encompute](https://github.com/BAder82t/Encompute) | AGPL-3.0 |
+| let organisations check each other's phishing and Certificate Transparency analysis by recomputing it (research MVP) | [CyberMesh](https://github.com/BAder82t/CyberMesh) | Apache-2.0 |
 
 Licences above were read from each repository's `LICENSE` file. Each repository's own `LICENSING.md` or README is the authority, and it may change independently of this page.
 
@@ -45,7 +46,7 @@ Pin any third-party Action, including ours, to a full commit SHA and not to a ta
 ## Research repositories
 
 - [kem-cct-matrix](https://github.com/BAder82t/kem-cct-matrix): a compiler-induced timing leak in PQClean HQC-128 across clang releases, with the evidence, harnesses and a CI gate.
-- [PermNet-RM](https://github.com/BAder82t/PermNet-RM): a branch-free Reed-Muller encoder for HQC.
+- [PermNet-RM](https://github.com/BAder82t/PermNet-RM): a branch-free Reed-Muller encoder for HQC, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.19556200).
 
 ## Security reports
 
